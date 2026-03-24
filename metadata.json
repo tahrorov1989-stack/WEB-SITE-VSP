@@ -1,0 +1,5 @@
+{
+  "name": "Samarqand Viloyat Stomatologiya Poliklinikasi",
+  "description": "Samarqand viloyat stomatologiya poliklinikasining rasmiy veb-sayti. 1979-yildan beri professional stomatologik xizmatlar.",
+  "requestFramePermissions": ["geolocation"]
+}
